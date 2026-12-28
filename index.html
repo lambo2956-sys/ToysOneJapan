@@ -1,72 +1,31 @@
-
-<!DOCTYPE html>
-<html lang="id">
+<!doctype html>
+<html amp lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Loading...</title>
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      background-color: #ffffff;
-      color: #111827;
-      font-family: system-ui, -apple-system, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    #white-page {
-      display: none;
-      text-align: center;
-      padding: 24px;
-    }
-    #white-page h1 {
-      font-size: 20px;
-      margin: 0 0 8px;
-    }
-    #white-page p {
-      font-size: 14px;
-      color: #6b7280;
-      margin: 0;
-    }
+  <meta charset="utf-8">
+  <title>Ares188</title>
+  <link rel="canonical" href="https://ares-188.shop/register">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+  <style amp-custom>
+    body{margin:0;font-family:system-ui,sans-serif;background:#0b0b0b;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+    .box{width:100%;max-width:400px;background:#141414;border:1px solid #d4af37;border-radius:16px;padding:24px 20px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+    .logo{font-size:28px;font-weight:800;letter-spacing:1px;color:#ffd700;margin:0}
+    .sub{font-size:13px;color:#ccc;margin:8px 0 18px}
+    .offer{font-size:22px;font-weight:800;color:#fff;margin:0 0 22px}
+    .offer span{color:#ffd700}
+    .btn{display:block;text-decoration:none;padding:14px 18px;border-radius:10px;font-weight:700;font-size:15px;margin-top:10px}
+    .btn-gold{background:linear-gradient(135deg,#ffe57f,#d4af37,#9c7214);color:#111;box-shadow:0 4px 0 #705009}
+    .btn-dark{background:#1b1b1b;color:#ffd700;border:1px solid #d4af37}
   </style>
 </head>
 <body>
-  <!-- Tampilan halaman putih untuk IP di luar Indonesia -->
-  <div id="white-page">
-    <h1>Selamat Datang</h1>
-    <p>Halaman ini hanya menampilkan informasi umum.</p>
-  </div>
-
-  <script>
-    (function () {
-      const targetIndonesia = "https://cuacabagus.s.gy/QPuar3";
-
-      function showWhitePage() {
-        document.getElementById("white-page").style.display = "block";
-      }
-
-      fetch("https://ipwho.is/")
-        .then(function (response) {
-          return response.json();
-        })
-        .then(function (data) {
-          if (data && data.success && data.country_code === "ID") {
-            // Pengunjung dari Indonesia diarahkan ke website asli
-            window.location.replace(targetIndonesia);
-          } else {
-            // Pengunjung dari negara lain melihat halaman putih
-            showWhitePage();
-          }
-        })
-        .catch(function () {
-          // Jika API gagal diakses atau diblokir adblocker, tampilkan halaman putih
-          showWhitePage();
-        });
-    })();
-  </script>
+  <main class="box">
+    <h1 class="logo">ARES188</h1>
+    <p class="sub">Khusus Member Baru VIP</p>
+    <p class="offer">25ribu <span>JADI</span> 25juta</p>
+    <a class="btn btn-gold" href="https://ares-188.shop/register" target="_blank" rel="noopener">Daftar Sekarang</a>
+    <a class="btn btn-dark" href="https://ares-188.shop/register" target="_blank" rel="noopener">Login Akun</a>
+  </main>
 </body>
 </html>
